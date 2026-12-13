@@ -10,3 +10,4 @@ class_name = "DeviceRelay"
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["DeviceRelay"]
+# deploy
